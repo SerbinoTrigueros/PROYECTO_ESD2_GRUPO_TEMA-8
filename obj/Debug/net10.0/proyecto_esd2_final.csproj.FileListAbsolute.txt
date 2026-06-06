@@ -1,0 +1,14 @@
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\bin\Debug\net10.0\proyecto_esd2_final.exe
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\bin\Debug\net10.0\proyecto_esd2_final.deps.json
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\bin\Debug\net10.0\proyecto_esd2_final.runtimeconfig.json
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\bin\Debug\net10.0\proyecto_esd2_final.dll
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\bin\Debug\net10.0\proyecto_esd2_final.pdb
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.AssemblyInfoInputs.cache
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.AssemblyInfo.cs
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.csproj.CoreCompileInputs.cache
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.dll
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\refint\proyecto_esd2_final.dll
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.pdb
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\proyecto_esd2_final.genruntimeconfig.cache
+C:\Users\serbi\source\repos\proyecto_esd2_final\proyecto_esd2_final\obj\Debug\net10.0\ref\proyecto_esd2_final.dll
